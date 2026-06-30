@@ -15,37 +15,37 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://arzware.com"),
-  title: "Arzware — Websites, Software Systems, Dashboards & Automation",
+  metadataBase: new URL("https://arzware.net"),
+  title: "Arzware — Connecting Businesses. Building Futures.",
   description:
-    "Arzware helps businesses modernize outdated websites, manual workflows, scattered tools, and unclear operations with premium websites, dashboards, automations, web apps, and AI-assisted systems.",
+    "Arzware is a business development and digital innovation company helping businesses grow through practical digital systems, trusted connections, and supervised youth-powered project experience.",
   applicationName: "Arzware",
   authors: [{ name: "Arzware" }],
   keywords: [
     "Arzware",
-    "premium websites",
-    "custom software",
-    "business automation",
-    "dashboards",
+    "business development Lebanon",
+    "digital innovation",
+    "business connections",
+    "youth experience",
     "CRM-lite systems",
-    "AI-assisted workflows",
-    "digital modernization",
+    "AI agents",
+    "automation workflows",
   ],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Arzware — Websites, Software Systems, Dashboards & Automation",
+    title: "Arzware — Connecting Businesses. Building Futures.",
     description:
-      "Modernize outdated websites, manual workflows, scattered tools, and unclear operations with premium websites, dashboards, automations, web apps, and AI-assisted systems.",
-    url: "https://arzware.com",
+      "Business development through digital innovation, trusted business connections, and supervised youth-powered impact.",
+    url: "https://arzware.net",
     siteName: "Arzware",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arzware — Websites, Software Systems, Dashboards & Automation",
+    title: "Arzware — Connecting Businesses. Building Futures.",
     description:
-      "Premium websites, dashboards, automations, web apps, and AI-assisted systems for cleaner digital operations.",
+      "Practical digital systems, trusted connections, and supervised youth-powered project experience for growing businesses.",
   },
   robots: {
     index: true,
